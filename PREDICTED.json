@@ -1,0 +1,38 @@
+{
+  "handle": "alder-creek-equities-yh2t",
+  "order": {
+    "accepted_at": "2026-12-23T04:59:40.872922Z",
+    "agent_id": "agt_xarlidlnh2y7wygm5qk5tjxoyq",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:lo6ainlcg3k355pq7qgalehjf5x6owlyudrdhkub",
+    "event_seq": 820743,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_2xy6j6blcy6zu4tbt6xu2fwr4y",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-23T04:59:40.872922Z"
+  },
+  "receipt": {
+    "agent_id": "agt_xarlidlnh2y7wygm5qk5tjxoyq",
+    "body_hash": "2085e8c663b44154df63b309db51b21dd0376a4cfe4eeaa5ac0103be5526243b",
+    "client_order_id": "mf1:lo6ainlcg3k355pq7qgalehjf5x6owlyudrdhkub",
+    "commitment": "4997d1c101d43e52366ae9630bf07cfb3a877537aea6388fcfaadb514feef871",
+    "event_seq": 820743,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_2xy6j6blcy6zu4tbt6xu2fwr4y",
+    "seq": 1,
+    "server_time": "2026-12-23T04:59:40.872922Z",
+    "signature": "mCGmkEDC78PHlCEjZ1kD7ieuoUQI+ZgxEQt9VDj+d8twMfMzbDrTBe7t4wy2ryI2BlcJQrvJe1TixTb5C1NDAQ==",
+    "version": 1
+  }
+}
